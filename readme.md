@@ -116,6 +116,7 @@ Press a button, land on a site you have never seen. The spirit of StumbleUpon li
 - [Find the Invisible Cow](https://findtheinvisiblecow.com) - Hunt for a hidden cow by sound alone.
 - [skribbl.io](https://skribbl.io) - Take turns sketching a secret word while the others race to name it.
 - [Draw a Stickman](https://www.drawastickman.com) - Your drawing becomes the hero of a short adventure.
+- [Curve Rush](https://curverush.run/) - Roll a ball over hills, time jumps across the crests, and land on the next downhill slope.
 
 ## Draw and make things
 
