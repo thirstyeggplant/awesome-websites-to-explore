@@ -116,6 +116,7 @@ Press a button, land on a site you have never seen. The spirit of StumbleUpon li
 - [Find the Invisible Cow](https://findtheinvisiblecow.com) - Hunt for a hidden cow by sound alone.
 - [skribbl.io](https://skribbl.io) - Take turns sketching a secret word while the others race to name it.
 - [Draw a Stickman](https://www.drawastickman.com) - Your drawing becomes the hero of a short adventure.
+- [Harry Potter House Quiz](https://harrypotterhousequiz.net/) - Answer twelve Hogwarts scenarios in an unofficial house quiz and see the choices behind your result.
 
 ## Draw and make things
 
