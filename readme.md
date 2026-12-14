@@ -186,6 +186,7 @@ Press a button, land on a site you have never seen. The spirit of StumbleUpon li
 - [Open Culture](https://www.openculture.com) - Free courses, films, audiobooks and lectures.
 - [kottke.org](https://kottke.org) - A daily blog of links about art, science and design since 1998.
 - [Nestflix](https://nestflix.fun) - A catalogue of the fictional films and shows that appear inside real ones.
+- [Sablet](https://sablet.xn--udsye.art/) - Leave an anonymous plain-text note and send a black cat to fetch a stranger's wax-sealed page from the archive.
 
 ## More collections
 
