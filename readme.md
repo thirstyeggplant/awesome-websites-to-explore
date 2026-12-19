@@ -117,6 +117,8 @@ Press a button, land on a site you have never seen. The spirit of StumbleUpon li
 - [skribbl.io](https://skribbl.io) - Take turns sketching a secret word while the others race to name it.
 - [Draw a Stickman](https://www.drawastickman.com) - Your drawing becomes the hero of a short adventure.
 
+- [Daily Caffeine Higher or Lower](https://www.prefecturestea.com/daily-caffeine-quiz) - Compare five daily pairs of Japanese teas, bottled drinks and coffee to guess which serving has more caffeine.
+
 ## Draw and make things
 
 - [AutoDraw](https://www.autodraw.com) - Doodle something and get a cleaner drawing suggested.
