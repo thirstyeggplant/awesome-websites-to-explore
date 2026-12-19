@@ -116,6 +116,7 @@ Press a button, land on a site you have never seen. The spirit of StumbleUpon li
 - [Find the Invisible Cow](https://findtheinvisiblecow.com) - Hunt for a hidden cow by sound alone.
 - [skribbl.io](https://skribbl.io) - Take turns sketching a secret word while the others race to name it.
 - [Draw a Stickman](https://www.drawastickman.com) - Your drawing becomes the hero of a short adventure.
+- [Block Puzzle](https://www.blockpuzzletorture.store/) - Drag blocks that cannot rotate into a wooden tray to fill every square, cutting pieces that do not fit with scissors.
 
 ## Draw and make things
 
