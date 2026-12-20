@@ -122,6 +122,7 @@ Press a button, land on a site you have never seen. The spirit of StumbleUpon li
 - [AutoDraw](https://www.autodraw.com) - Doodle something and get a cleaner drawing suggested.
 - [Quick, Draw!](https://quickdraw.withgoogle.com) - A machine tries to guess what you are drawing against the clock.
 - [Kleki](https://kleki.com) - A free painting program in a browser tab.
+- [DrawMini](https://drawmini.com) - Paint 11 in a browser tab, for people without Windows. Free, no account, no AI.
 - [JS KidPix](https://kidpix.app) - The cheerful children's paint program, rebuilt for the web.
 - [Streetmix](https://streetmix.net) - Design a street lane by lane: bikes, trees, buses, benches.
 - [Everyone Draw](https://everyonedraw.com) - A shared, endless canvas of pixels.
