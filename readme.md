@@ -195,6 +195,7 @@ Press a button, land on a site you have never seen. The spirit of StumbleUpon li
 - [ooh.directory](https://ooh.directory) - Thousands of good blogs sorted by subject.
 - [r/InternetIsBeautiful](https://www.reddit.com/r/InternetIsBeautiful/) - A community that shares useful and pleasing websites.
 - [Chrome Experiments](https://www.chromeexperiments.com) - The archive of creative experiments made for the browser.
+- [PlayFind](https://findasmallgametoplay.com/) - Pick a free small browser game from a curated collection and play it right away, with no download or sign-up.
 
 ## Contributing
 
