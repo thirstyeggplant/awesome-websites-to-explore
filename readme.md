@@ -59,6 +59,7 @@ Press a button, land on a site you have never seen. The spirit of StumbleUpon li
 - [The Scale of the Universe 2](https://htwins.net/scale2/) - Zoom from the smallest known things to the size of the cosmos.
 - [Experiments with Google](https://experiments.withgoogle.com) - Hundreds of browser experiments with code, AI, music and maps.
 - [VOLE.wtf](https://vole.wtf) - A pile of daft little games and toys from one inventive studio.
+- [Bopbop](https://www.bopbop.toys/) - Pop a bubble, snap a chocolate bar or brush a rug clean and hear the sound each gesture makes.
 
 ## Travel from your chair
 
