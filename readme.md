@@ -60,6 +60,8 @@ Press a button, land on a site you have never seen. The spirit of StumbleUpon li
 - [Experiments with Google](https://experiments.withgoogle.com) - Hundreds of browser experiments with code, AI, music and maps.
 - [VOLE.wtf](https://vole.wtf) - A pile of daft little games and toys from one inventive studio.
 
+- [Catplay](https://catplay.games/) - Stroke a cat, play with a feather wand, or choose a photo of your own cat to pet.
+
 ## Travel from your chair
 
 - [Radio Garden](https://radio.garden) - Spin a globe and tune in to live local radio wherever you stop.
