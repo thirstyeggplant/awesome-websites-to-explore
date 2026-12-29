@@ -126,6 +126,7 @@ Press a button, land on a site you have never seen. The spirit of StumbleUpon li
 - [Streetmix](https://streetmix.net) - Design a street lane by lane: bikes, trees, buses, benches.
 - [Everyone Draw](https://everyonedraw.com) - A shared, endless canvas of pixels.
 - [Wplace](https://wplace.live) - Paint pixel art onto a world map with everyone else.
+- [BloomForMe](https://bloomforme.com/birth-flower) - Pick up to six months and watch their flowers assemble into a walking bouquet.
 
 ## Gloriously pointless
 
