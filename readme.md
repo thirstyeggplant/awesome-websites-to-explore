@@ -151,6 +151,7 @@ Press a button, land on a site you have never seen. The spirit of StumbleUpon li
 - [This Word Does Not Exist](https://thisworddoesnotexist.com) - Invented words with confident definitions.
 - [InspiroBot](https://inspirobot.me) - Motivational posters that go strange quickly.
 - [Library of Babel](https://libraryofbabel.info) - Every possible page of text, already written, waiting to be searched.
+- [DSH Explore](https://dshapp.ai/gallery?channel=games&lang=en) - Try AI-made browser games, from running a railway to catching a falling rocket.
 
 ## Questions to argue about
 
