@@ -157,6 +157,7 @@ Press a button, land on a site you have never seen. The spirit of StumbleUpon li
 - [Moral Machine](https://www.moralmachine.net) - Decide what a driverless car should do when every choice harms someone.
 - [Philosophy Experiments](https://philosophyexperiments.com) - Short interactive tests of your moral and logical intuitions.
 - [Any Human Ever](https://anyhumanever.com) - Draws one life at random from everyone who has ever lived.
+- [Rank Everything](https://settlenothing.com/) - Choose between two unrelated things and see how everyone else voted.
 
 ## Pretend to work
 
